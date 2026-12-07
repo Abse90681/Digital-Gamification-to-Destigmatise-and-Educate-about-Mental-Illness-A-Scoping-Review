@@ -1,6 +1,6 @@
 # Reference List
 
-Digital Gamification and Serious Games for Mental Illness Stigma and Mental Health Literacy: A Scoping Review. Abhishek Selvakumar and Wafa Mahmoud, College of Science and Engineering, Hamad Bin Khalifa University, Doha, Qatar. References are numbered as cited in the report; references 15–37 are the 23 included studies (study IDs S01–S23), and references 38–41 are the four linked reports, each charted under the study it reports on.
+Digital Gamification and Serious Games for Mental Illness Stigma and Mental Health Literacy: A Scoping Review. References are numbered as cited in the report; references 15–37 are the 23 included studies (study IDs S01–S23), and references 38–41 are the four linked reports, each charted under the study it reports on.
 
 ## Background and methods (1–14)
 
