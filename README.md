@@ -1,7 +1,5 @@
 # Digital Gamification and Serious Games for Mental Illness Stigma and Mental Health Literacy: A Scoping Review
 
-Abhishek Selvakumar and Wafa Mahmoud, College of Science and Engineering, Hamad Bin Khalifa University, Doha, Qatar
-
 This repository holds the supplementary material for the review: the data extraction and synthesis files and the full reference list with links.
 
 ## Files
