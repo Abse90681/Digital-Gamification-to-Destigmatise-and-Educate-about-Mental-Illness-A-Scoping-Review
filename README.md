@@ -62,5 +62,5 @@ Numbered as cited in the report. References 15–37 are the 23 included studies;
 
 ## Generative AI use
 
-To know more about the AI used during this research: INSERT AIDOI LINK HERE
+To know more about the AI used during this research: <https://hikma.hbku.edu.qa/aidoi/11.000000/j4BZ0S6zRt9x_public>
 
